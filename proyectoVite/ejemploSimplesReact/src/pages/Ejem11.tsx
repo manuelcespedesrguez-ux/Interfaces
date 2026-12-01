@@ -9,10 +9,10 @@ function MiComponente() {
 
     useEffect(  () => {
         console.log("Esto se muestra una sola vez, cuando se monta el componente")
-    }  ,  [])
 
-    useEffect(  () => {
-        console.log("Esto se muestra una sola vez, cuando la página se renderice")
+        return () => {
+            console.log("Esto ocurre una vez cuando se desmonta el componente")
+        }
     }  ,  [])
 
     function handleClick() {
