@@ -15,6 +15,11 @@ function MiComponente() {
         }
     }  ,  [])
 
+    useEffect(  () => {
+        console.log("Esto se muestra una sola vez, cuando la página se renderice")
+
+    }  , )
+
     function handleClick() {
         setContador(contador + 1)
     }
