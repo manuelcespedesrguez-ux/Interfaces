@@ -10,19 +10,21 @@ export default function Ejem12() {
 
     useEffect(  () => { // Se ejecuta cuando se monta el componente
         const controller = new AbortController()
+        let active = true
         async function load() {
             try{
                 const datos = await PokemonService(controller.signal)
                 setPokemons(datos)
             } catch(error) {
-                setError("¡¡¡Error chungo!!! " + error)
+                if(active) setError("¡¡¡Error chungo!!! " + error)
             } finally {
-                setLoading(false)
+                if(active) setLoading(false)
             }        
         }
         load()
 
         return () => { // Se ejecuta cuando se desmonta el componente
+            active = false
             controller.abort() 
         }
     }, [])
