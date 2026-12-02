@@ -19,6 +19,13 @@ import Ejem09 from './pages/Ejem09'
 import Ejem10 from './pages/Ejem10'
 import Ejem11 from './pages/Ejem11'
 import Ejem12 from './pages/Ejem12'
+import Ejem13 from './pages/Ejem13'
+import Ejem14 from './pages/Ejem14'
+import Ejem15 from './pages/Ejem15'
+import Ejem16 from './pages/Ejem16'
+import Ejem17 from './pages/Ejem17'
+import Ejem18 from './pages/Ejem18'
+
 
 
 function App() {
@@ -45,6 +52,12 @@ function App() {
         <Link to="/ejem10">Ej10</Link>
         <Link to="/ejem11">Ej11</Link>
         <Link to="/ejem12">Ej12</Link>
+        <Link to="/ejem13">Ej13</Link>
+        <Link to="/ejem14">Ej14</Link>
+        <Link to="/ejem15">Ej15</Link>
+        <Link to="/ejem16">Ej16</Link>
+        <Link to="/ejem17">Ej17</Link>
+        <Link to="/ejem18">Ej18</Link>
       </nav>
       <Routes>
         <Route
@@ -75,6 +88,12 @@ function App() {
         <Route path="/ejem10" element={<Ejem10/>} />
         <Route path="/ejem11" element={<Ejem11/>} />
         <Route path="/ejem12" element={<Ejem12/>} /> 
+        <Route path="/ejem13" element={<Ejem13/>} /> 
+        <Route path="/ejem14" element={<Ejem14/>} /> 
+        <Route path="/ejem15" element={<Ejem15/>} /> 
+        <Route path="/ejem16" element={<Ejem16/>} />
+        <Route path="/ejem17" element={<Ejem17/>} />
+        <Route path="/ejem18" element={<Ejem18/>} /> 
       </Routes>
     </>
   )
