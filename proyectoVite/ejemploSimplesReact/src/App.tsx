@@ -32,7 +32,7 @@ function App() {
 
   return (
     <>
-      <nav className='flex gap-6 justify-center p-4'>
+      <nav className='flex gap-4 justify-center p-4'>
         <Link to="/">Principio</Link>
         <Link to="/contacto">Contacto</Link>
         <Link to="/productos">Productos</Link>
