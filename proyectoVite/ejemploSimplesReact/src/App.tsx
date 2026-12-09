@@ -23,6 +23,7 @@ import Ejem15 from './pages/Ejem15'
 import Ejem16 from './pages/Ejem16'
 import Ejem17 from './pages/Ejem17'
 import Ejem18 from './pages/Ejem18'
+import DetectarInactividad from './components/DetectarInactividad'
 
 
 
@@ -63,12 +64,13 @@ function App() {
             <main className="mt-36 text-center">
               <h1 className="text-4xl text-blue-700 p-4">Bienvenido</h1>
               <Alumno nombre="Manuel" edad={20} />
+              <DetectarInactividad />
             </main>
           }
         />
         <Route path="/productos" element={<Productos />}/>
         <Route path="/contacto" element={<Contacto />}/>
-        {partidos.map(({ ruta, nombreCorto, ...props }) => (
+        {partidos.map(({ ruta, ...props }) => (
           <Route key={ruta} path={ruta} element={<PartidoPolitico {...props} />} />
         ))}
         {/* Route[path="/ejem$$" element={<Ejem$$}]/*12 */} 
