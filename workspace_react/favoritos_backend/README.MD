@@ -13,4 +13,13 @@ npm i -D typescript @types/express @types/node
     "build": "tsc",
     "start": "node dist/server.ts"
 ```
+## Arrancar el contenedor de bd
+docker compose up -d
+docker compose ps
+docker compose exec db psql -U postgres -d favoritos
 
+## Instalar la dependencia de postgresql
+```
+npm i pg 
+npm i -D --save-dev @types/pg
+```
