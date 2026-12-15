@@ -23,3 +23,13 @@ docker compose exec db psql -U postgres -d favoritos
 npm i pg 
 npm i -D --save-dev @types/pg
 ```
+
+## Instalamos la dependencia Argon2
+```
+npm i argon2
+```
+
+## Instalamos la dependencia de validador de contraseña Zod
+```
+npm i zod
+```
