@@ -1,4 +1,4 @@
-import { pool } from "../../db/postgres.js"
+import { pool } from "../db/postgres.js"
 
 
 export async function insertUser(email: string, password_hash: string) {

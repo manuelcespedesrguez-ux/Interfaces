@@ -1,7 +1,8 @@
 import argon2 from "argon2"
-import { insertUser } from "../repositories/user.repository.js"
-import { RegisterInput } from "../schemas/auth.schema.js"
+import { insertUser } from "../auth/user.repository.js"
+import { RegisterInput } from "./auth.schema.js"
 
+// EL servicio trabaja con APIs, disco y repositorios
 export async function registerUser(user: RegisterInput) {
     const {email, password} = user
     // Encriptamos el password
@@ -12,5 +13,5 @@ export async function registerUser(user: RegisterInput) {
             parallelism: 4
         }
     )
-    insertUser(email, password_hash)
+    return insertUser(email, password_hash)
 }
